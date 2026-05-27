@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ovagar.es/</loc><priority>1.0</priority></url>
+  <url><loc>https://ovagar.es/compraventa.html</loc><priority>0.9</priority></url>
+  <url><loc>https://ovagar.es/taller-mecanica.html</loc><priority>0.9</priority></url>
+  <url><loc>https://ovagar.es/chapa-pintura.html</loc><priority>0.9</priority></url>
+  <url><loc>https://ovagar.es/contacto.html</loc><priority>0.8</priority></url>
+  <url><loc>https://ovagar.es/cita.html</loc><priority>0.8</priority></url>
+  <url><loc>https://ovagar.es/legal/aviso-legal.html</loc><priority>0.4</priority></url>
+  <url><loc>https://ovagar.es/legal/privacidad.html</loc><priority>0.4</priority></url>
+  <url><loc>https://ovagar.es/legal/cookies.html</loc><priority>0.4</priority></url>
+  <url><loc>https://ovagar.es/legal/accesibilidad.html</loc><priority>0.4</priority></url>
+</urlset>

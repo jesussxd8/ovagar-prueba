@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+  <title id="title">OVAGAR Grupo Automoción</title>
+  <desc id="desc">Logotipo circular negro y oro con silueta de coche.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff4c6"/>
+      <stop offset=".2" stop-color="#d6a653"/>
+      <stop offset=".5" stop-color="#a36b2c"/>
+      <stop offset=".78" stop-color="#e9c16b"/>
+      <stop offset="1" stop-color="#6f461e"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="760" height="260" rx="34" fill="#0a0a0b"/>
+  <circle cx="130" cy="130" r="103" fill="none" stroke="url(#gold)" stroke-width="13"/>
+  <circle cx="130" cy="130" r="86" fill="none" stroke="#f5d98e" stroke-width="2" opacity=".5"/>
+  <g fill="#f8f1dc" opacity=".92">
+    <rect x="74" y="79" width="13" height="13" rx="2"/><rect x="92" y="79" width="13" height="13" rx="2"/><rect x="110" y="79" width="13" height="13" rx="2"/>
+    <rect x="83" y="96" width="13" height="13" rx="2"/><rect x="101" y="96" width="13" height="13" rx="2"/>
+    <rect x="92" y="113" width="13" height="13" rx="2"/>
+  </g>
+  <g fill="none" stroke="#f5f2e8" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+    <path d="M104 143h30c10-19 21-26 46-26h34c17 0 30 8 45 24l28 4c9 2 16 10 16 19v14h-32" stroke-width="7"/>
+    <path d="M141 143h120" stroke-width="7"/>
+    <path d="M178 119l17 23h54" stroke-width="5"/>
+    <circle cx="142" cy="178" r="16" stroke-width="7"/>
+    <circle cx="252" cy="178" r="16" stroke-width="7"/>
+  </g>
+  <g filter="url(#glow)">
+    <text x="285" y="108" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="800" letter-spacing="2">OVAGAR</text>
+  </g>
+  <text x="289" y="163" fill="#f8f1dc" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" letter-spacing="1.8">GRUPO AUTOMOCIÓN</text>
+  <path d="M289 182h330" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <text x="289" y="217" fill="#b8b8b8" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.5">COMPRAVENTA · MECÁNICA · CHAPA Y PINTURA</text>
+</svg>
